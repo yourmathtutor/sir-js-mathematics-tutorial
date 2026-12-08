@@ -616,6 +616,81 @@ footer p {
     }
 }
 
+
+/* CONTACT SECTION */
+#contact {
+    padding: 65px 20px;
+}
+
+#contact .section-title {
+    text-align: center;
+    color: #102b50;
+    margin-bottom: 15px;
+}
+
+#contact .contact-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+#contact .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+#contact .contact-card {
+    background: #f4f7fb;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 4px solid #e5b84b;
+}
+
+#contact .contact-icon {
+    font-size: 35px;
+    color: #d6a344;
+    margin-bottom: 10px;
+}
+
+#contact .contact-card h3 {
+    color: #102b50;
+    margin: 8px 0;
+}
+
+#contact .contact-card p {
+    color: #26364a;
+}
+
+#contact .contact-card a {
+    color: #102b50;
+    font-weight: bold;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+#contact .contact-card a:hover {
+    color: #b58a2c;
+    text-decoration: underline;
+}
+
+#contact .contact-tagline {
+    text-align: center;
+    color: #102b50;
+    margin-top: 40px;
+    font-size: 18px;
+}
+
+@media(max-width: 600px) {
+    #contact .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
   
 </style>
 </head>
@@ -1164,21 +1239,46 @@ footer p {
 
 
 <!-- CONTACT -->
-
-<section id="contact">
+<section id="contact" class="light-section">
   <div class="container">
 
-    <div class="section-heading">
-      <h2>Get in Touch</h2>
+    <h2 class="section-title">GET IN TOUCH WITH US</h2>
 
-      <p>
-        For tutorial inquiries and mathematics learning support,
-        contact Sir J through your preferred communication channel.
-      </p>
+    <p class="contact-intro">
+      Have questions or want to start your mathematics learning journey?
+      Feel free to contact us. We would be happy to assist you!
+    </p>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <div class="contact-icon">✉</div>
+        <h3>Email Us</h3>
+        <p>For inquiries, questions, and concerns.</p>
+        <a href="mailto:oficiarjohnreyg@gmail.com">
+          oficiarjohnreyg@gmail.com
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">☎</div>
+        <h3>Call Us</h3>
+        <p>For tutorial inquiries and scheduling.</p>
+        <a href="tel:09662766447">
+          09662766447
+        </a>
+      </div>
+
     </div>
+
+    <p class="contact-tagline">
+      <strong>Better Understanding. Brighter Future.</strong>
+    </p>
 
   </div>
 </section>
+<!-- END CONTACT -->
+
 
 </main>
 
